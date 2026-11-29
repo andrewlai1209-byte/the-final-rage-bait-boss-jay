@@ -1,8 +1,8 @@
 # The Final Rage Bait Boss Jay
 
-A browser game about fighting the Dark Army and facing Jay in five rounds of debate and combat. Choose Andrew or Casper, punch two soldiers to earn a sword, then survive all five rounds. Open `dist/index.html` in a modern browser to play.
+A 2D side-scrolling arcade game. Choose Andrew or Casper, defeat the Dark Army, collect the sword and face Jay in five rounds of debate and combat.
 
-Combat outcomes are randomized. Between rounds the player recovers health; losing all health ends the run.
+Open `dist/index.html` in a modern browser. Move with **A/D**, jump with **W**, crouch with **S**, and attack with the **left mouse button**. Touch controls appear on touch devices. Defeat the first three soldiers to reveal the sword; defeat all six and collect it to enter Jay's arena. Combat can heal or damage either fighter. Crouching reduces incoming damage.
 
 Licensed under the MIT License.
 
